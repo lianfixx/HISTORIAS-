@@ -6,6 +6,7 @@
 - Una idea por lámina. Si hay que releer, sobra texto.
 - Empezar por lo concreto: una escena, una cifra, una frase que alguien dijo.
 - Frases desiguales. Tres frases del mismo largo seguidas suenan a plantilla.
+- Nunca decir ni insinuar que la historia, la imagen o el texto los hizo una IA. Regla absoluta de Emi; de IA se puede hablar como tema.
 - Sin fórmulas: «descubre», «al siguiente nivel», «¿sabías que…?», «no es solo X, es Y», «en resumen», listas de tres adjetivos.
 - Sin raya larga, sin punto y coma, sin mayúsculas en cada palabra.
 - Emojis: casi siempre ninguno. El motor no los dibuja; si Emi quiere uno, lo añade en Instagram (se anota en `nota_publicacion`).

@@ -1,16 +1,17 @@
 # Traído de Vox Studio
 
-Copia de solo lectura, actualizada el 2026-11-10 con `historias.py vox`. No editar aquí: lo de video se corrige en Vox; lo propio de historias va en `aprendizajes.md`.
+Copia de solo lectura, actualizada el 2026-11-16 con `historias.py vox`. No editar aquí: lo de video se corrige en Vox; lo propio de historias va en `aprendizajes.md`.
 
 
 ## aprendizajes.md
 
 - 2026-11-10 · Investigación: el único «Castorena Abogados» con identidad pública es fiscal-administrativo (castorena.com.mx). Regla: no publicar nada de este espacio hasta que Emi confirme el despacho y este dé su visto bueno. Sin humor, sin caricatura.
+- 2026-11-10 · Emi confirmó que castorena.com.mx es su despacho. Regla: el espacio queda habilitado; sin humor ni caricatura; en el primer video preguntar si el despacho debe dar visto bueno antes de publicar.
 
 
 ## MARCA.md
 
-**Estado: candidato. Falta que Emi confirme que este es su despacho.** La investigación del 10/11/2026 solo encontró un despacho «Castorena» con identidad pública propia, y es fiscal-administrativo, no laboral-burocrático.
+**Estado: despacho confirmado por Emi el 10/11/2026** (castorena.com.mx es su despacho). El estilo visual sigue siendo candidato hasta que apruebe un primer video. El sitio público presenta práctica fiscal, administrativa y de amparo; la práctica laboral-burocrática que Emi lleva no aparece ahí.
 
 ## Fuente verificada
 
@@ -37,5 +38,5 @@ Copia de solo lectura, actualizada el 2026-11-10 con `historias.py vox`. No edit
 
 ## Sin verificar
 
-Que sea el despacho de Emi; su práctica laboral-burocrática; si existe manual de marca; el aspecto real del logotipo.
+Si existe manual de marca; el aspecto real del logotipo; si el despacho quiere revisar cada video antes de publicarlo (preguntarlo a Emi en el primero).
 

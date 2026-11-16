@@ -947,6 +947,33 @@ def cargar_plan(ruta: Path) -> dict:
     return plan
 
 
+# Regla de Emi (13/11/2026, llegó por Vox y vale para todos los espacios): «jamás en nada digas que lo armó una IA».
+# Hablar de IA como tema sí se puede; lo que no se puede es atribuirle a una IA lo que se publica.
+_AGENTE_IA = r"(?:una |la |el |un )?(?:ia|i\.a\.|inteligencia artificial|chat ?gpt|claude|gemini|maquina|robot)\b"
+_HECHO = r"(?:hech|cread|generad|editad|armad|disenad|escrit|dibujad)[oa]s?"
+_HIZO = r"(?:hizo|hicieron|armo|armaron|edito|creo|crearon|genero|generaron|escribio|diseno|dibujo)"
+_AUTORIA_IA = [
+    r"\b(?:lo|la|los|las|esto|todo)\s+(?:lo\s+|la\s+)?" + _HIZO + r"\s+" + _AGENTE_IA,
+    r"\b(?:este|esta|estos|estas|mi|mis)\s+(?:historia|historias|lamina|laminas|imagen|imagenes|foto|fotos|fondo|diseno|texto|post|contenido)\b"
+    r"[^.!?]{0,30}?\b(?:" + _HECHO + r"\s+(?:100\s*%\s*)?(?:con|por)|(?:lo|la|los|las)\s+" + _HIZO + r")\s+" + _AGENTE_IA,
+    r"^\s*" + _HECHO + r"\s+(?:100\s*%\s*)?(?:con|por)\s+" + _AGENTE_IA + r"\s*[.!]*\s*$",
+    r"\b(?:te escribe|les escribe|te habla|aqui escribe|soy)\s+" + _AGENTE_IA,
+    r"\bno (?:lo|la) (?:hice|escribi|disene) yo\b",
+]
+
+
+def dice_que_lo_hizo_una_ia(texto: str) -> str:
+    """Devuelve el fragmento que atribuye la historia a una IA, o "" si no hay."""
+    t = unicodedata.normalize("NFD", str(texto).lower())
+    t = "".join(c for c in t if unicodedata.category(c) != "Mn")
+    t = " ".join(re.sub(r"[«»“”\"'¡¿,;:()\[\]]", " ", t).split())
+    for patron in _AUTORIA_IA:
+        m = re.search(patron, t)
+        if m:
+            return m.group(0).strip()
+    return ""
+
+
 def _contiene(texto: str, frase: str) -> bool:
     return re.search(r"(?<!\w)" + re.escape(frase) + r"(?!\w)", texto) is not None
 
@@ -1002,6 +1029,10 @@ def validar(plan: dict, base: Path | None = None, final: bool = True) -> tuple[l
         bajo = " ".join(textos.lower().split())
         avisos += [f"lámina {i}: «{f}» suena a texto de máquina; dilo como lo diría Emi" for f in FRASES_IA if _contiene(bajo, f)]
         errores += [f"lámina {i}: «{f}» está prohibida en este espacio" for f in prohibidas if f and _contiene(bajo, f)]
+        publicado = [b["texto"] for b in lam.get("bloques", [])] + [(lam.get("sticker") or {}).get("texto", "")]
+        for frase in filter(None, (dice_que_lo_hizo_una_ia(t) for t in publicado + [" ".join(publicado)])):
+            errores.append(f"lámina {i}: «{frase}» dice que esto lo hizo una IA. Regla de Emi: jamás se dice. Reescríbelo")
+            break
         if "—" in textos:
             avisos.append(f"lámina {i}: lleva raya larga (—); en una historia escrita a mano casi nadie la usa")
     if final and len(laminas) > 1 and isinstance(laminas[-1], dict) and not (laminas[-1].get("sticker") or brief.get("sin_cierre")):

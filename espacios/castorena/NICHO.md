@@ -23,3 +23,12 @@ Emi (11/11/2026): «apenas descubriremos el nicho». La cuenta aún no existe, a
 ## Preguntas que hace la gente (respuestas a historias, DM, comentarios)
 
 ## Hipótesis de la semana
+
+Semana del 16 al 22 de noviembre de 2026 (sin datos todavía):
+
+1. El público de la firma responde a lo práctico (qué hacer cuando llega un requerimiento) más que a lo conceptual.
+2. Mostrar cómo se trabaja sirve más que anunciar servicios.
+
+## Bitácora de revisiones
+
+- 2026-11-15 · Primera revisión programada. Sin cuenta de Instagram, sin capturas en `_estadisticas`, sin fotos en `_fotos` y sin secuencias entregadas; la box no respondió y no se pudo mirar Instagram. No hay nada que medir: se dejaron hipótesis e ideas para la semana. `Revisado` sigue en «nunca» porque no hubo datos.

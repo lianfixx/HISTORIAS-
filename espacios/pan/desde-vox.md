@@ -1,6 +1,6 @@
 # Traído de Vox Studio
 
-Copia de solo lectura, actualizada el 2026-11-10 con `historias.py vox`. No editar aquí: lo de video se corrige en Vox; lo propio de historias va en `aprendizajes.md`.
+Copia de solo lectura, actualizada el 2026-11-16 con `historias.py vox`. No editar aquí: lo de video se corrige en Vox; lo propio de historias va en `aprendizajes.md`.
 
 
 ## aprendizajes.md

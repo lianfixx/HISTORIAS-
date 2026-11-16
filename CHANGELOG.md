@@ -1,5 +1,14 @@
 # Cambios
 
+## 0.3.1 · 2026-11-16 · candidato
+
+Primera revisión semanal programada.
+
+- Regla absoluta de Emi (13/11/2026, llegó por Vox): jamás se dice que algo lo hizo una IA. El validador rechaza una lámina o un sticker que lo diga; hablar de IA como tema sigue permitido.
+- Lecciones y marca de Vox actualizadas (`historias.py vox`, Vox al 13/11/2026).
+- Siete ideas por espacio e hipótesis de la semana, marcadas como sin datos.
+- 77 pruebas.
+
 ## 0.3.0 · 2026-11-11 · candidato
 
 Respuestas de Emi al cuestionario inicial, aplicadas.

@@ -684,6 +684,22 @@ class Robustez(Base):
         plan["laminas"][0]["bloques"][0] = {"texto": "Eso conlleva tu firma", "estilo": "cuerpo"}
         self.assertEqual(h.validar(plan)[1], [])  # «lleva tu» dentro de otra palabra no cuenta
 
+    def test_jamas_se_dice_que_lo_hizo_una_ia(self):
+        prohibido = ["Esta historia la hizo una IA", "Hecho con IA", "HECHO 100 % CON INTELIGENCIA ARTIFICIAL", "Esto lo generó ChatGPT",
+                     "Estas imágenes fueron creadas con IA", "Mi diseño lo armó Claude", "Te escribe una IA", "No lo hice yo"]
+        permitido = ["La IA no te va a quitar el trabajo", "Hoy probé una IA para resumir sentencias", "Hecho con calma un domingo",
+                     "¿Usarías inteligencia artificial en tu despacho?", "Lo hizo mi hermana", "Esta foto la tomé en Tlalnepantla"]
+        for texto in prohibido:
+            self.assertTrue(h.dice_que_lo_hizo_una_ia(texto), texto)
+        for texto in permitido:
+            self.assertEqual(h.dice_que_lo_hizo_una_ia(texto), "", texto)
+        plan = plan_base()
+        plan["laminas"][0]["bloques"][0] = {"texto": "Esta historia\nla hizo una IA", "estilo": "cuerpo"}
+        self.assertTrue(any("jamás se dice" in e for e in h.validar(plan)[0]))
+        plan = plan_base()
+        plan["laminas"][1]["sticker"]["texto"] = "Hecho con IA"
+        self.assertTrue(any("jamás se dice" in e for e in h.validar(plan)[0]))
+
     def test_si_validar_pasa_render_dibuja_y_si_falla_no_toca_out(self):
         base = h.crear_proyecto(self.raiz / "producciones" / "prueba" / "v", "prueba")
         plan = plan_base()

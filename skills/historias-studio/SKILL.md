@@ -2,8 +2,8 @@
 name: historias-studio
 description: "Crear secuencias de historias de Instagram (1080x1920) para los espacios de Emi (personal, MILLA, Castorena, PAN/Acción Juvenil), cada uno por separado: preguntar el brief, proponer guion, elegir fotos reales, imitar el look de una referencia de Pinterest, dibujar las láminas y entregarlas en Drive. Usar al pedir historias, stories, una secuencia o carrusel de historias, al mandar una referencia de Pinterest, al revisar el nicho de la semana o al corregir láminas ya hechas. No es para videos (eso es Vox Studio) ni para carruseles del feed."
 metadata:
-  version: "0.3.0"
-  release_date: "2026-11-11"
+  version: "0.3.1"
+  release_date: "2026-11-16"
   language: "es-MX"
 ---
 
@@ -51,6 +51,8 @@ Las respuestas se guardan en `brief` del plan, con las palabras de Emi en `brief
 Elegir una [estructura](references/estructuras.md) según el objetivo y decirle a Emi cuál y por qué. Presentar el guion lámina por lámina en texto llano (no JSON): qué se ve, qué dice, qué sticker lleva. Ofrecer una o dos alternativas de gancho. Proponer con libertad (un formato distinto, un remate, una foto mejor), marcándolo como propuesta.
 
 Cómo se escribe, para que suene a Emi y no a máquina: [voz](references/voz.md). En corto: primera persona, como le escribiría a un amigo; una idea por lámina; hasta 30 palabras (28 en `milla` y `pan`, 24 en `castorena`); nada de «descubre», «al siguiente nivel», «¿sabías que…?»; sin rayas largas. Los emojis no se dibujan (las tipografías no los tienen y el validador los rechaza): si Emi quiere uno, lo pone en Instagram y se anota en `nota_publicacion`.
+
+**Jamás se dice que algo lo hizo una IA** (regla absoluta de Emi, 13/11/2026): ni en una lámina, ni en un sticker, ni en el texto para copiar. Hablar de IA como tema sí se puede. El validador lo rechaza.
 
 **No se dibuja en limpio hasta que Emi aprueba el guion.** Entonces `guion_aprobado: true`. Para enseñarle cómo va quedando antes de eso: `$H render DIR --borrador`.
 

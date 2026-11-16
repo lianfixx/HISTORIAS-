@@ -23,3 +23,13 @@ Emi (11/11/2026): «apenas descubriremos el nicho». La cuenta aún no existe, a
 ## Preguntas que hace la gente (respuestas a historias, DM, comentarios)
 
 ## Hipótesis de la semana
+
+Semana del 16 al 22 de noviembre de 2026 (sin datos todavía):
+
+1. Lo laboral trae más mensajes que lo familiar.
+2. Desmentir un mito genera más respuestas que explicar un derecho.
+3. Mandar a WhatsApp convierte mejor que la caja de preguntas.
+
+## Bitácora de revisiones
+
+- 2026-11-15 · Primera revisión programada. Sin cuenta de Instagram, sin capturas en `_estadisticas`, sin fotos en `_fotos` y sin secuencias entregadas; la box no respondió y no se pudo mirar Instagram. No hay nada que medir: se dejaron hipótesis e ideas para la semana. `Revisado` sigue en «nunca» porque no hubo datos.
