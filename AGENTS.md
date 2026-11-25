@@ -25,3 +25,7 @@ Este repositorio es **Historias Studio**: el método, el motor y la memoria con 
 - Lecciones: `historias.py aprender` (no se borran). Nicho: `references/nicho.md`.
 - Antes de subir: `python3 tools/verificar.py`. GitHub lo repite en cada push.
 - Si no puedes escribir en el repositorio, entrega a Emi un «Registro pendiente para el repositorio» con el texto exacto a añadir.
+
+## Protocolo común entre IA
+
+Este repositorio sigue `ia/PROTOCOLO.md`; las reglas comunes y el control automático están en `ia/REGLAS.md`. Todo cambio se registra en `CHANGELOG.md` con la línea `- Agente:`.
