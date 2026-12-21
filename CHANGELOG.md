@@ -1,5 +1,14 @@
 # Cambios
 
+## 2026-12-20 · Revisión semanal del nicho (22 de noviembre al 20 de diciembre)
+
+- Agente: Claude Code (sesión en la nube, tarea programada)
+- Solicitud: tarea «Revisión semanal del nicho de historias», que Emi pidió programar el 11/11/2026.
+- Cambios: una sola revisión para las semanas acumuladas. Sin cuentas, sin estadísticas y sin secuencias entregadas, así que no hay nada medido: siete ideas por espacio para la semana del 21 al 27 de diciembre y bitácora en cada `NICHO.md`. Lecciones de Vox al 11/12/2026 traídas con `historias.py vox` (sin cambios de marca nuevos; Castorena sigue «de usted» en Vox y «de tú» aquí, ya decidido por Emi). Sin cambios en el motor ni en la versión de la skill.
+- Archivos: `espacios/*/ideas.md`, `espacios/*/NICHO.md`, `espacios/*/desde-vox.md`, `espacios/DESDE-VOX.md`, `espacios/APRENDIZAJES.md`, `CHANGELOG.md`.
+- Verificación: `python3 tools/verificar.py` → aprobado (77 pruebas, con Pillow 13.0.0); `python3 ia/verificar.py ci` → ver el control de GitHub en este push.
+- Pendiente: catalogar las 11 fotos de `personal/_fotos` cuando Emi pida la primera secuencia; la box de Emi está sin saldo, así que no se pudo leer Instagram ni buscar cuentas de referencia; las revisiones del 22 y 29 de noviembre y del 13 de diciembre no se cerraron a tiempo.
+
 ## 2026-11-25 · Control automático entre IA (registro y secretos)
 
 - Agente: claude.ai (sesión en la nube desde Claude in Chrome, claude-opus-5-5)

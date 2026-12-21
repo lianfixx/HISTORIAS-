@@ -13,3 +13,15 @@ Hipótesis sin datos: todavía no hay cuenta ni estadísticas. Cada línea: día
 - Vie · Una publicación del DOF de la semana y a quién le afecta (con la referencia) · Anuncio · enlace · si la actualidad jurídica interesa aquí
 - Sáb · Cómo se prepara un expediente antes de una audiencia · Detrás de cámaras · sin sticker · si mostrar el trabajo humaniza la firma
 - Dom · Sin publicación: descanso de la cuenta, o repetir en destacadas la mejor de la semana · — · — · si publicar seis días basta
+
+## Semana del 21 al 27 de diciembre de 2026
+
+Hipótesis sin datos: sigue sin haber cuenta ni estadísticas. Las ideas de la semana del 16 de noviembre no se usaron y siguen valiendo. Cada línea: día · tema · estructura · cierre · qué se quiere averiguar. Antes de publicar cualquiera: visto bueno del despacho. Nada sobre asuntos en curso ni clientes; plazos y fechas solo con fuente oficial.
+
+- Lun · Los días inhábiles de fin de año y por qué importan para un plazo (con la fuente oficial) · Enseñar: concepto · enlace al sitio · si lo práctico trae visitas
+- Mar · Qué revisar del buzón tributario antes de salir de vacaciones · Tres pasos · caja de preguntas · si el público es de contribuyentes o de abogados
+- Mié · Un error común al contar un plazo · Error común · quiz · si el quiz funciona aquí
+- Jue · Sin publicación (24 de diciembre) · — · — · —
+- Vie · Sin publicación (25 de diciembre) · — · — · —
+- Sáb · Lo que cambia en enero según lo ya publicado en el DOF (con la referencia) · Anuncio · enlace · si la actualidad jurídica interesa
+- Dom · «El Derecho empieza por los hechos»: un cierre de año en una lámina · Diario · sin sticker · si un cierre sobrio se ve

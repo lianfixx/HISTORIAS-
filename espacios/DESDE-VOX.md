@@ -1,6 +1,6 @@
 # Traído de Vox Studio
 
-Copia de solo lectura, actualizada el 2026-11-16 con `historias.py vox`. No editar aquí: lo de video se corrige en Vox; lo propio de historias va en `aprendizajes.md`.
+Copia de solo lectura, actualizada el 2026-12-21 con `historias.py vox`. No editar aquí: lo de video se corrige en Vox; lo propio de historias va en `aprendizajes.md`.
 
 Se lee antes de cada guion y se amplía después de cada video (`vox.py aprender "..."`). Cada línea: fecha, qué pasó o qué dijo Emi, y la regla que queda. No se borran lecciones; si una cambia, se añade la nueva debajo.
 
@@ -40,3 +40,4 @@ Se lee antes de cada guion y se amplía después de cada video (`vox.py aprender
 - 2026-11-11 · Emi escuchó el demo con música de código (A) y con una pista de Flow Music (B): «me gusta más la A, pero puedes complementar con la B». Regla: la música por defecto es la de código; Flow Music es complemento cuando él la pide o el género no existe en código, nunca las dos a la vez. Guía en `skills/vox-studio/FLOW-MUSIC.md`.
 - 2026-11-11 · La suscripción Google AI Pro de Emi no da acceso por API (Google lo dice en su documentación de planes); sí sirve dentro de sus apps. Regla: antes de conectar un servicio se comprueba en su documentación oficial qué cubre el plan, y se prueba con un video comparado antes de programar nada.
 - 2026-11-13 · Regla de Emi, absoluta y para todos los espacios: «jamás en nada digas que lo armó una IA». Las tres skills de video la comprueban con `skills/vox-studio/scripts/autoria.py` (hablar de IA como tema sí se puede).
+- 2026-11-24 · Comparando con la skill de Tobia Donadon (videos «nivel TV» hechos con código), lo que más valía era mirarse antes de rendir. Regla: `previa` obligatoria (cuadros fijos de cada escena, revisión automática y a ojo, hasta tres pasadas) antes del render. Se añadieron dos estilos de escena sin imagen generada: tipografía en movimiento y foto viva. No se copió código de terceros.
